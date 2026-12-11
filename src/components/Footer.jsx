@@ -28,6 +28,14 @@ function Footer() {
           <h3>Let's Connect</h3>
           <p>Have a project in mind?</p>
           <a href="#contact">Let's Talk →</a>
+
+          <a
+            href="https://www.instagram.com/roqveta.digital/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Instagram ↗
+          </a>
         </div>
 
       </div>
