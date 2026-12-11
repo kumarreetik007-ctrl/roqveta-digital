@@ -36,9 +36,13 @@ html {
 }
 
 .logo {
+  display: flex;
+  align-items: center;
   font-size: 27px;
   font-weight: 800;
   letter-spacing: 2px;
+  text-decoration: none;
+  white-space: nowrap;
 }
 
 .logo span {
@@ -47,6 +51,7 @@ html {
 
 .nav-links {
   display: flex;
+  align-items: center;
   gap: 35px;
 }
 
@@ -74,6 +79,17 @@ html {
 .nav-button:hover {
   background: #348aff;
   transform: translateY(-2px);
+}
+
+/* MOBILE MENU BUTTON */
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 30px;
+  cursor: pointer;
 }
 
 /* =====================================
@@ -200,8 +216,6 @@ html {
   margin: 0 auto;
 }
 
-/* Portfolio Heading */
-
 .section-heading {
   text-align: center;
   margin-bottom: 50px;
@@ -232,7 +246,7 @@ html {
   margin-top: 15px;
 }
 
-/* Cafe 45 Project Card */
+/* PORTFOLIO CARD */
 
 .portfolio-card {
   display: block;
@@ -283,8 +297,6 @@ html {
   max-width: 650px;
 }
 
-/* Project Services Tags */
-
 .project-services {
   display: flex;
   flex-wrap: wrap;
@@ -301,8 +313,6 @@ html {
   border-radius: 20px;
   font-size: 12px;
 }
-
-/* Project Button */
 
 .project-button {
   display: inline-block;
@@ -349,20 +359,69 @@ footer {
 @media (max-width: 768px) {
 
   .navbar {
-    padding: 20px 5%;
+    position: relative;
+    display: flex;
     flex-wrap: wrap;
-    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    min-height: 85px;
+    gap: 0;
   }
 
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    font-size: 23px;
+  }
+
+  .logo-mark {
+    flex-shrink: 0;
+  }
+
+  .logo-text {
+    display: block;
+    white-space: nowrap;
+    line-height: 1.1;
+  }
+
+  .logo-text small {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-top: 5px;
+  }
+
+  .menu-toggle {
+    display: block;
+    flex-shrink: 0;
+    padding: 5px;
+    z-index: 2;
+  }
+
+  /* MENU OPENS IN NORMAL PAGE FLOW */
+
   .nav-links {
-    order: 3;
+    display: none;
+    position: static;
     width: 100%;
-    justify-content: space-between;
-    gap: 12px;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    padding: 25px 20px;
+    background: #080e1c;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .nav-links.active {
+    display: flex;
   }
 
   .nav-links a {
-    font-size: 12px;
+    font-size: 15px;
   }
 
   .hero {
@@ -412,5 +471,13 @@ footer {
 
   .project-services span {
     font-size: 11px;
+  }
+
+  .contact {
+    padding: 70px 6%;
+  }
+
+  footer {
+    padding: 25px 6%;
   }
 }
