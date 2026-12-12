@@ -4,6 +4,7 @@ function Portfolio() {
     <section className="portfolio-section" id="portfolio">
       <div className="portfolio-container">
 
+        {/* Section Heading */}
         <div className="section-heading">
           <span className="section-tag">OUR WORK</span>
 
@@ -17,35 +18,33 @@ function Portfolio() {
           </p>
         </div>
 
+        {/* Project Card */}
         <div className="portfolio-card">
+
           <div className="portfolio-content">
 
             <span className="project-category">
-              RESTAURANT WEBSITE
+              WEBSITE DESIGN CONCEPT
             </span>
 
-            <h3>Cafe 45</h3>
+            <h3>Restaurant Website</h3>
 
             <p>
-              A modern restaurant website designed to showcase
-              the brand, create an engaging experience and help
-              customers explore the restaurant online.
+              A modern and responsive restaurant website concept
+              designed to showcase a brand, highlight its offerings
+              and create a better online experience for customers.
             </p>
 
+            {/* Project Services */}
             <div className="project-services">
               <span>Web Development</span>
               <span>UI Design</span>
               <span>Responsive Design</span>
             </div>
 
-            <a
-              href="https://cafe45-demo.netlify.app/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="project-button"
-            >
-              View Live Project ↗
-            </a>
+            <span className="project-category">
+              CONCEPT PROJECT
+            </span>
 
           </div>
         </div>
